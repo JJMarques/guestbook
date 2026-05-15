@@ -58,7 +58,7 @@ export default function GuestbookForm() {
                 <button
                     type="submit"
                     disabled={loading}
-                    className="w-full py-2 px-4 bg-accent text-white text-sm font-medium rounded-md disabled:opacity-50"
+                    className="w-full py-2 px-4 bg-accent text-white text-sm font-medium rounded-md disabled:opacity-50 cursor-pointer"
                     >
                     {loading ? 'A enviar...' : 'Enviar mensagem'}
                 </button>

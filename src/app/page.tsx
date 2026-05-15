@@ -14,7 +14,7 @@ export default async function Home() {
           <GuestbookForm />
           <div className="mt-12 flex flex-col gap-4">
             {allMessages.map((msg) => (
-              <div key={msg.id} className="p-4 bg-surface rounded-lg border border-border">
+              <div key={msg.id} className="min-h-20 p-4 bg-surface rounded-lg border border-border">
               <p className="text-text-primary text-sm">{msg.message}</p>
               <p className="text-text-secondary text-xs mt-2">{msg.name}</p>
             </div>
